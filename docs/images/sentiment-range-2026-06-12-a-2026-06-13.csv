@@ -1,0 +1,5 @@
+sep=;
+Fecha;Texto Original;Texto Interpretado;Prevision;Probabilidad;Palabras clave
+"13-06-2026";"El producto esta increíble, funciona perfecto";"The product is incredible, it works perfect";"Positivo";"0.9849";"perfect, incredible, work"
+"13-06-2026";"I'm very disappointed, the product arrived broken and was unusable";"I'm very disappointed, the product arrived broken and was unusable";"Negativo";"0.8632";"disappointed, im, broken, product"
+"13-06-2026";"O serviço é ótimo, recomendo muito este fornecedor.";"The service is great, I highly recommend this supplier.";"Positivo";"0.9911";"great, highly, highly recommend, recommend"
